@@ -1,0 +1,3 @@
+[submodule "lib/m18"]
+	path = lib/m18
+	url = https://github.com/besi/kicad-m18
