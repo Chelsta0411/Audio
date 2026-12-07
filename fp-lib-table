@@ -1,4 +1,5 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "m18") (type "KiCad") (uri "${KIPRJMOD}/lib/m18/m18.pretty") (options "") (descr ""))
+	(lib (name "m18") (type "KiCad") (uri "C:/Users/Admin/Downloads/kicad-m18-main/kicad-m18-main/m18.pretty") (options "") (descr ""))
 )
